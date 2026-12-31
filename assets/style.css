@@ -61,7 +61,7 @@ a:hover{text-decoration-thickness:2px}
 .hoop{stroke:#fff}.board{stroke-width:7}.pole{stroke-width:5;opacity:.45}.net{stroke-width:1.5;opacity:.6}.rim{stroke:var(--ball);stroke-width:6}
 .court{background:var(--brasslight);color:var(--navy);border-top:5px solid #fff}
 .court .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center;justify-content:space-between;padding-block:14px}
-.court p{margin:0;font-size:15px;line-height:1.5}
+.court p{margin:0;max-width:none;font-size:15px;line-height:1.5}
 .play span:empty{display:none}.play{display:flex;align-items:center;gap:16px;font-size:15px;font-weight:600}
 .play button{font:600 16px var(--body);min-height:46px;padding:0 20px;background:var(--navy);color:#fff;border:0;border-radius:3px;cursor:pointer}
 .play button:hover{background:#2b4070}
