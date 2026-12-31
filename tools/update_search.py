@@ -12,12 +12,10 @@ import html, json, pathlib, re
 BASE = 'https://m-yamada-phd.github.io/Portfolio/'
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SKIP = {'posts/new-post-template.html'}
-ORG = {'@type': 'CollegeOrUniversity', 'name': 'Whittier College', 'url': 'https://www.whittier.edu/'}
 PERSON = {
     '@type': 'Person', '@id': BASE + '#person', 'name': 'Masahiro Yamada',
     'alternateName': 'Dr. Masa', 'honorificSuffix': 'Ph.D.',
-    'jobTitle': 'Assistant Professor of Kinesiology', 'worksFor': ORG,
-    'url': BASE + 'about.html', 'sameAs': ['https://whittier.edu/node/11974'],
+    'url': BASE + 'about.html',
     'knowsAbout': ['Motor learning', 'Motor control', 'Attentional focus', 'Kinesiology'],
 }
 
