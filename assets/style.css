@@ -101,6 +101,7 @@ input[type=search],select{font:16px var(--body);min-height:46px;padding:8px 12px
 .post .lede{margin:18px 0 28px}
 .post h2{font-size:25px;margin:34px 0 10px}
 .post img{max-width:100%;height:auto}
+.post .fig{margin:24px 0 8px}.post .fig img{display:block;background:#fff;border-radius:3px}.post .small{overflow-wrap:anywhere}.post h3{margin:26px 0 8px}
 .post li{margin-bottom:.4em}
 .terms{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:12px 0 0}
 .terms li{border:1px solid var(--brass);padding:3px 10px;font-size:15px;background:var(--card);border-radius:3px;margin:0}

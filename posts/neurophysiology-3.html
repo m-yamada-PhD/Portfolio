@@ -33,10 +33,67 @@
 <div class="wrap postgrid">
 <article class="post">
 <!-- The post itself: h2 for headings, p for paragraphs -->
-<h2>Depolarization, Repolarization &amp; Refractory Period</h2>
-<p>When Na+ influx reaches threshold (−55 mV), voltage-gated Na+ channels snap open, spiking voltage to +30/+40 mV within 1 ms. Na+ channels then close and slower voltage-gated K+ channels open, driving repolarization and a brief hyperpolarization overshoot. While the Na+ channels are inactivated, no stimulus can fire a new AP (absolute refractory period). During hyperpolarization, only a stronger-than-normal stimulus can (relative refractory period).</p>
-<h2>Electrical → Chemical → Electrical Relay</h2>
-<p>At the synapse, the AP triggers synaptic vesicles to release neurotransmitters across the cleft, binding postsynaptic receptors to open ion channels and generate the next neuron's AP.</p>
+<h2>Introduction</h2>
+<p>In Vol. 1, I reviewed the basic anatomy of the neuron and the classification of the nervous system. I briefly introduced the fact that action potentials are generated and propagate along the axon to the axon terminal. In Vol. 2, I reviewed terms and concepts important to understanding electrical potential. Then, we learned the resting membrane potential.</p>
+<p>Now that you have laid the foundation, I will discuss action potential generation, propagation, and synapsing.</p>
+<h2>Action potential generation: Depolarization</h2>
+<p>At rest, the internal environment of a neuron is maintained to be negative (around - 70 mV for neural cells, - 90 mV for skeletal muscles). When an action potential is generated, the resting membrane potential changes through ion exchange. Specifically:</p>
+<ul><li>
+When the neuron is stimulated by another presynaptic neuron, Na+ ions flow in (Na+ <strong>influx</strong>) at the cellular membrane of the dendrites or the cell body. If the change in the resting membrane potential is not substantial, nothing happens.
+</li><li>
+However, once the voltage change is substantial, something special happens. This '<em>substantial'</em> point is called the <strong>threshold</strong>, which is around <strong>- 55 mV.</strong> Because positive ions flow into the more negative environment (-70 mV), the intracellular environment becomes <em>less negative</em> (or more positive).
+</li><li>
+Once the voltage reaches the threshold ( - 55 mV), it forces the <strong>voltage-gated Na+ channels</strong> to open. This causes a large and quick influx of Na+ ions into the cell, known as <strong>depolarization</strong>. This is action potential generation. By creating a large wave of electrical differences (that is, voltage), it can be used to do mechanical work.
+</li></ul>
+<p>One important point is that any activity (influx of positively charged ions) below the threshold does not trigger depolarization. However, once it reaches the threshold, the full response occurs. So, there's no middle ground. It is 1 or 0 (activate or not activate). In other words, there's no "small activation." <strong>A single action potential is ALWAYS the same REGARDLESS of the stimulus received at the cell body/dendrites</strong>. Even if the stimulus is REALLY big, the magnitude of depolarization is the same as for weaker stimuli that reached threshold. This is called the "<strong>all-or-none principle</strong>."</p>
+<p>Let me finish the whole story of action potentials.</p>
+<p class="fig"><img src="../assets/notes/action-potential-level-1_01.png" width="588" height="511" loading="lazy" alt="Figure: Action potential generation: Depolarization"></p>
+<p class="small soft">Image(s) adapted from https://commons.wikimedia.org/wiki/File:Action_potential.svg by <a href="https://en.wikipedia.org/wiki/User:Chris_73">en:User:Chris 73</a>, updated by <a href="https://en.wikipedia.org/wiki/User:Diberri">en:User:Diberri</a>, converted to SVG by <a href="https://commons.wikimedia.org/wiki/User:Tomtheman5">tiZom</a>, licensed under <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.en">CC BY-SA 3.0</a></p>
+<h2>Repolarization and hyperpolarization</h2>
+<ul><li>
+The duration of depolarization is about 1ms (100th of a second!). So, almost immediately after depolarization, which peaks around +30 to + 40 mV, the voltage-gated Na+ channels close; at the same time, the <strong>voltage-gated K+ channels</strong> open, moving K+ out of the cell. This (with the closure of the Na+ channels) contributes to a negative deflection (returning to the resting membrane potential). This process is called <strong>repolarization</strong>.
+</li><li>
+Often, the K+ channels continue to open (because they are slower than the Na+ channels to open/close). This can lead to a continuous leakage of the positively charged ions (K+), and the resting membrane potential becomes even more negative than the original resting membrane potential (-70 mV). This overshoot is called <strong>hyperpolarization</strong>. Cardiac cells do not hyperpolarize (and therefore look different).
+</li><li>
+If a stimulus occurs during hyperpolarization, another action potential cannot be generated until the resting membrane potential returns to a normal resting state (-70 mV). This period, during which you cannot generate a new one, is called the <strong>refractory period.</strong>
+</li></ul>
+<h2>Action potential propagation</h2>
+<p>Imagine that the action potential generated at the cell body in the mechanism explained above will now travel along the axon. In the scenario I described, a presynaptic neuron delivered a stimulus to the dendrites of a postsynaptic neuron, generating an action potential in the cell body. To be more anatomically accurate, an action potential is generated at the neck of the cell body, where the cell body transitions to its axon. This place is called the <strong>axon hillock</strong>. This is the beginning of propagation:</p>
+<p class="fig"><img src="../assets/notes/action-potential-level-1_02.jpg" width="960" height="983" loading="lazy" alt="Figure: Action potential propagation"></p>
+<p class="small soft">Image(s) from <a href="https://commons.wikimedia.org/wiki/File:Cono_ax%C3%B3nico_Esq.jpg">https://commons.wikimedia.org/wiki/File:Cono_ax%C3%B3nico_Esq.jpg</a> by Maarten H.P. Kole ; ∙Greg J. Stuart, licensed under <a href="https://creativecommons.org/licenses/by/4.0/deed.en">CC BY 4.0</a></p>
+<ul><li>
+One important characteristic of neural cells is that once an action potential is generated, it moves only in <strong>one direction toward the axon terminal.</strong> This rule holds across all neuron types and is not affected by myelination.
+</li></ul>
+<p>Once an action potential is generated at the axon hillock, one common misunderstanding that my students always have is that the 'same' action potential travels all the way to transmit information. In reality, an action potential is not an Amazon package that contains information, but rather a wave of electrical potential. Thus, the 'wave' of depolarization dissipates (decays) very quickly.</p>
+<p>Thus, what actually happens is that the depolarization at the axon hillock triggers another depolarization of the neighboring section of the axon, and this 'new' action potential triggers the generation of a new action potential in the adjacent segment. Therefore, the entire process is repeated many times along the length of the axon. This is THE method of action potential transmission in unmyelinated neurons.</p>
+<p>However, in myelinated neurons, the parts where axons are wrapped by myelin sheaths are "skipped" during action-potential generation (since ions do not leak out in the myelinated area, the voltage decays very slowly, maintaining the depolarized 'wave'). This greatly reduces the number of action potentials that need to be generated because another action potential is generated only at the node of Ranvier. For this reason, <strong>myelinated axons</strong> are more efficient and <strong>can transmit information much faster.</strong> This skipping of action potential propagation is called <strong>saltatory conduction.</strong></p>
+<p class="fig"><img src="../assets/notes/action-potential-level-1_03.png" width="1271" height="705" loading="lazy" alt="Figure: Action potential propagation"></p>
+<p class="small soft">Image(s) from https://commons.wikimedia.org/wiki/File:Propagation_of_action_potential_along_myelinated_nerve_fiber_en.svg by <a href="https://commons.wikimedia.org/wiki/User:Helixitta">Helixitta</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/deed.en">CC BY 4.0</a></p>
+<p>The following animation beautifully depicts the visual comparison between unmyelinated and myelinated neurons.</p>
+<p class="fig"><img src="../assets/notes/action-potential-level-1_04.gif" width="960" height="960" loading="lazy" alt="Figure: Action potential propagation"></p>
+<p class="small soft">Image(s) from https://commons.wikimedia.org/wiki/File:Saltatory_Conduction.gif by <a href="https://docjana.com/saltatory-conduction/">Dr. Jana</a>, licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY 4.0</a></p>
+<h2>Signal transmission to ANOTHER neuron</h2>
+<p>Once an AP reaches the axon terminals, an AP from the presynaptic neuron <strong>does NOT</strong> directly generate an AP in the postsynaptic neuron. As introduced in Vol. 1, two neurons are not in direct contact but are closely located with each other between the end bulb of the presynaptic neuron and the dendrites of the postsynaptic neuron; this site is called a synapse. If they are not physically in contact, how do they transmit information?</p>
+<p>Now, the relay system changes from an electrical signal to a chemical signal: the <strong>neurotransmitters</strong>. These are <em>chemical messengers.</em> Let's see how it happens in chronological order (figure below).</p>
+<ol><li>
+When an AP reaches the end bulb, it stimulates the <strong>synaptic vesicles</strong> to move toward the membrane. The synaptic vesicles are sacs that store neurotransmitters.
+</li><li>
+Eventually, the vesicles release a specific type of neurotransmitter into the synapse.
+</li><li>
+The neurotransmitter travels across the <strong>synaptic cleft</strong> and
+</li><li>
+attaches to <strong>receptors</strong> on the postsynaptic neuron that are embedded in the cell membrane.
+</li><li>
+This activates the opening of the <strong>channels</strong>.
+</li><li>
+Once the channels are open, it can cause an AP to be generated in the postsynaptic neuron.
+</li></ol>
+<p>This is the mechanism of the relaying system (without discussing too much detail). Thus, information transmission is an electrical signal (action potential in the presynaptic neuron) --&gt; chemical signal (neurotransmitter) --&gt; an electrical signal (action potential in the postsynaptic neuron). So the type of signal messenger switches back and forth between electrical and chemical signals.</p>
+<p class="fig"><img src="../assets/notes/action-potential-level-1_05.png" width="913" height="557" loading="lazy" alt="Figure: Signal transmission to ANOTHER neuron"></p>
+<p class="small soft">Image from <a href="https://commons.wikimedia.org/wiki/File:Synapse_Illustration2_tweaked.svg">https://commons.wikimedia.org/wiki/File:Synapse_Illustration2_tweaked.svg</a> by <a href="https://en.wikipedia.org/wiki/User:Nrets">Nrets</a>. This work is licensed under CC BY-SA 4.0.</p>
+<p>In this post, I reviewed the basic knowledge of electricity, just enough to understand action potentials and the generation of action potentials. Now, you have learned the whole story of how an action potential is generated, travels, and transmits information to another neuron. In the next post, I will discuss a sensory neuron- the beginning of action potential generation.</p>
+<p><strong>The terms we learned today are listed below.</strong> In the future posts, I will assume that readers understand these terms:</p>
+<p>anions, cations, ions, electrical impulses, potentials, conductors, insulators, Current (I), amperes (A), resistance (R), voltage (V), depolarization, repolarization, hyperpolarization, cell membranes, ion channels, resting membrane potentials, refractory period, voltage-gated N+ or K+ channels, Na+/K+ pump, the all-or-none principle, sultatory conduction, neurotransmitters, and synaptic vesicles.</p>
 
 <h2>Key terms</h2>
 <ul class="terms"><li>Threshold (−55 mV)</li><li>Depolarization</li><li>Repolarization</li><li>Hyperpolarization</li><li>Refractory Period</li><li>Saltatory Conduction</li><li>Neurotransmitters</li></ul>

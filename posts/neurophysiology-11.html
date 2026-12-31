@@ -33,8 +33,92 @@
 <div class="wrap postgrid">
 <article class="post">
 <!-- The post itself: h2 for headings, p for paragraphs -->
-<h2>Not Truly Independent</h2>
-<p>Reflexes execute motor responses at the spinal cord without waiting for cerebral perception, yet sensory signals simultaneously ascend to the brain, and brainstem/cerebellar pathways constantly tune reflex gain.</p>
+<h2>Introduction</h2>
+<p>Throughout the series, I have primarily focused on the basic processes of neural signaling and voluntary motor control that bypass the cerebrum. However, in reality, the vast majority of movements are controlled unconsciously. More precisely, basic frameworks of movement are controlled at the spinal or brainstem level. Thus, we always leverage the basic neural circuits. So, while goal-oriented movements (i.e., motor skills) are the main topic of this series, we can't fully understand motor learning without understanding the underlying mechanisms that form the foundation of our movement. That said, today's focus is motor control via reflexes.</p>
+<h2>Quick review</h2>
+<p>In Vol. 6, I discussed the ascending pathways of motor control (from the sensory receptors --&gt; afferent neurons --&gt; spinal cord --&gt; cerebrum). In that discussion, I mentioned that 3 pathways at the basic level:</p>
+<ol><li>
+Sensory neurons directly innervate an alpha motor neuron at the spinal cord.
+</li><li>
+Sensory neurons indirectly innervate an alpha motor neuron via interneuron(s) in the spinal cord.
+</li><li>
+Sensory neuron ascends toward the brain.
+</li></ol>
+<p>And regardless, 1 or 2 (or 1 &amp; 2), 3 happens. And only after the information reaches the brain and the brain processes the information, you 'perceive' the sensation.</p>
+<p>The first 2 pathways define <strong>reflexes</strong>: motor control without bypassing the brain in response to sensory information. It is important to clarify that this does NOT mean that the neural circuit of reflexes is completely independent. The neural circuit of reflexes is interconnected, modified, and monitored by (primarily) the brainstem and cerebellum.</p>
+<p>Vol. 6 and Vol. 7 further discuss the neural pathways for information processing in the brain.</p>
+<h2>Monosynaptic reflexes</h2>
+<p>The simplest form of reflexes related to motor control is the <strong>stretch reflex</strong> in response to lengthening of muscles.</p>
+<p>As we discussed in Vol. 4, one of the proprioceptors in our somatosensory system is called a <strong>muscle spindle</strong>. Muscle spindles consist of:</p>
+<p>(a) sensory neurons (<strong>Type Ia afferent neurons</strong>),</p>
+<p>(b) special muscle fibers called <strong>intrafusal fibers</strong>,</p>
+<p>(c) motor neurons responsible for innervating intrafusal fibers called <strong>gamma motor neurons</strong>, and</p>
+<p>(d) the <strong>capsule</strong> that encloses everything.</p>
+<ol><li>
+Intrafusal fibers are found in the belly of a muscle. When the entire muscle (say, biceps) is stretched, intrafusal fibers are also stretched. Since Ia sensory neurons' nerve endings wrap around the intrafusal fibers, this sensory information (lengthening of the intrafusal fibers) will be sent toward the spinal cord.
+</li><li>
+Ia sensory fibers are the afferent neurons for the muscle spindle. This neuron can directly synapse with alpha motor neurons of the same muscle group. Alpha motor neurons innervate the skeletal muscle fibers (as a contrast to intrafusal fibers, skeletal muscle fibers are also called <strong>extrafusal fibers</strong>), not intrafusal fibers. Activating alpha motor neurons results in muscle contraction. Because it bypasses only one type of neuron (sensory --&gt; motor), this reflex is classified as a <strong>monosynaptic reflex</strong>.
+</li><li>
+Thus, one function of the stretch reflex is a protective mechanism (contracting the muscle) in response to unexpected stretch of the muscle.
+</li></ol>
+<p><strong>Motor control of reflex</strong></p>
+<ul><li>
+The muscle spindle also serves to adjust <strong>muscle tone</strong>. Activation of Ia afferent neurons can also activate gamma motor neurons, which activate intrafusal fibers. When a gamma motor neuron activates intrafusal fibers, it sends sensory information. Thus, it augments (increases) the sensitivity of this reflex system.
+</li></ul>
+<p><strong>Clinical implication</strong></p>
+<ul><li>
+A specific example of the stretch reflex is the <strong>patellar reflex</strong> (the knee-jerk test), which you must have experienced at some point in your life during a physical test by a physician. When a physician taps the tendon, it stretches the quadriceps muscle. This triggers the muscle spindle, which activates the muscle to contract. As a result, if the normal reflex is intact, the leg will extend.
+</li></ul>
+<p class="fig"><img src="../assets/notes/reflexes-level-1_01.png" width="405" height="357" loading="lazy" alt="Figure: Monosynaptic reflexes"></p>
+<p class="small soft">Image from <a href="https://commons.wikimedia.org/wiki/File:Patellar-knee-reflex.png">https://commons.wikimedia.org/wiki/File:Patellar-knee-reflex.png</a> by <a href="https://en.wikipedia.org/wiki/User:ChristinaT3">ChristinaT3</a> licensed CC BY-SA 3.0</p>
+<h2>Disynaptic reflexes: Reciprocal inhibition</h2>
+<p>When a stretch reflex occurs, the Ia afferent neuron is not only directly connected to alpha motor neurons of the agonist muscle but also synapses with <strong>Ia inhibitory interneurons</strong> (Glycine is the neurotransmitter). These interneurons connect to the <strong>antagonist muscle</strong>. In the case of the patellar tendon reflex, the agonist muscle is the quadriceps muscle. Thus, the antagonist muscle is the hamstring muscle (flexor muscles). Ia inhibitory interneurons suppress the antagonist muscle. So, the response is to relax the antagonist muscle in order for the flexor muscle not to interrupt the leg extension. Since this neural circuit requires 2 relays (afferent --&gt; interneuron --&gt; motor neuron, instead of the afferent neuron directly activating the alpha motor neuron), it is classified as a <strong>disynaptic reflex.</strong> The specific example of this reflex is called <strong>reciprocal inhibition</strong> (activation of the <em>agonist</em> Ia sensory fibers inhibits the <em>antagonist</em> motor neuron). This reciprocal inhibition is the basis of smooth reflex coordination.</p>
+<h2>Disynaptic reflexes: Renshaw cells</h2>
+<p>Another interesting neuron is called a <strong>Renshaw cell.</strong> It is a type of interneuron, but it receives inputs from both Ia afferents of the agonist muscle and the descending pathway (primarily) from the brainstem (also from the cerebrum).</p>
+<ol><li>
+When excessive activation of the agonist muscle happens, this excites the Renshaw cell, which connects back to the same motor neuron through a small branch of the alpha motor neuron called the <strong>collateral branch</strong>. Since Renshaw cells are <strong>inhibitory interneurons</strong> (GABA/Glycine), they inhibit the alpha motor neuron that signals them. This relaxes the agonist muscle (Figure below)
+</li><li>
+Simultaneously, Renshaw cells activate <strong>Ia inhibitory interneurons</strong> of the <strong>ANTAGONIST</strong> muscle (not shown in the figure). Again, Renshaw cells cause inhibition. Thus, in this case, Renshaw cells inhibit the inhibition by Ia inhibitory interneurons that connect to the antagonist muscle. The consequence is activation of the antagonist muscle (because it stops inhibiting the antagonist muscle, it activates it). This (double-negative) process is called <strong>disinhibition</strong>.
+</li></ol>
+<p>This reflex is called <strong>recurrent inhibition</strong> or recurrent inhibitory feedback.</p>
+<p class="fig"><img src="../assets/notes/reflexes-level-1_02.png" width="662" height="463" loading="lazy" alt="Figure: Disynaptic reflexes: Renshaw cells"></p>
+<p class="small soft">Image from <a href="https://commons.wikimedia.org/wiki/File:Renshaw_cell_hariadhi.svg">https://commons.wikimedia.org/wiki/File:Renshaw_cell_hariadhi.svg</a> by <a href="https://commons.wikimedia.org/wiki/User:Hariadhi">Hariadhi</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a></p>
+<h2>Polysynaptic reflexes</h2>
+<p>Disynaptic reflex is a type of polysynaptic reflex. However, there are more complex form of reflexes that results in coordination of multiple limbs. When more than two interneurons are involved, it is called a <strong>polysynaptic reflex</strong>. An example is the <strong>withdrawal reflex</strong> triggered by the pain receptors.</p>
+<p class="fig"><img src="../assets/notes/reflexes-level-1_03.jpg" width="721" height="985" loading="lazy" alt="Figure: Polysynaptic reflexes"></p>
+<p class="small soft">Image from <a href="https://commons.wikimedia.org/wiki/File:AnatomyTool_Crossed_extensor_reflex.jpg">https://commons.wikimedia.org/wiki/File:AnatomyTool_Crossed_extensor_reflex.jpg</a> by <a href="https://anatomytool.org/content/cenveo-drawing-crossed-extensor-reflex-english-labels">Cenveo</a>, licensed under CC-BY 4.0.</p>
+<ol><li>
+When stepping on a sharp object, nociceptors (pain receptors) send afferent signals.
+</li><li>
+This activates <strong>inhibitory interneurons</strong> (GABA/Glycine) to alpha motor neurons of the extensor muscles (quads). Thus, it relaxes the extensor muscles.
+</li><li>
+Simultaneously, this activates <strong>excitatory interneurons (glutamate</strong> is the neurotransmitter<strong>)</strong> to the flexor muscles (hamstrings), causing it to bend the knee to move away from the sharp object.
+</li><li>
+To keep you from falling, the signal crosses to the contralateral side of the spinal cord through interneurons. The excitatory interneurons go to alpha motor neurons of the quads (extensor) of the standing leg (opposite leg).
+</li><li>
+Simultaneously, inhibitory interneurons deactivate (inhibit) the excitation of alpha motor neurons of the flexor muscles (hamstrings) of the standing leg. Because of 4 and 5, your standing leg is stabilized.
+</li></ol>
+<h2>Autogenic inhibition</h2>
+<p>Although much of the spinal reflexes I have introduced are reflexes related to muscle spindles (Ia afferent neurons), there are more different types of 'default' motor control systems. One important characteristic of the reflexes mentioned above (i.e., recurrent inhibition, reciprocal inhibition, pain withdrawal reflex) is that one type of sensory information can signal many different outputs (agonist and antagonist muscles). This is known as <strong>divergence</strong> (one-to-many). In the opposite direction, neural signals can <strong>converge</strong> (many sensory signals lead to a common output).</p>
+<p>An example of this process is a reflex related to the GTO (Golgi tendon organ). As introduced in Vol. 4, the GTO is located in the tendon of a muscle group. The GTO nerve ending wraps around the tendon to detect <strong>tension</strong> (when the collagen fibers stretch, they compress the nerve ending and discharge afferent signals). The type of afferent neuron for the GTO is an <strong>Ib afferent neuron</strong> (and thus, the interneuron for this is an <strong>Ib interneuron</strong>). The process follows:</p>
+<ul><li>
+When substantial tension is generated in a muscle, it will increase the risk of the tendon being detached from the bone by the force generated by its own muscle. Ib afferent neurons send a signal toward the spinal cord.
+</li><li>
+At the same time, such high tension is detected by other sensory receptors, such as the joint receptor at the joint and cutaneous receptors at the skin.
+</li><li>
+All of these sensory signals are transmitted to Ib inhibitory interneurons, which then inhibit the alpha motor neuron to relax the muscle. This process is called <strong>autogenic inhibition</strong>.
+</li></ul>
+<p>Although at the undergraduate level, students may learn that GTOs are only inhibitory. However, in a certain situation (locomotion), Ib afferent fibers can excite the muscle via excitatory interneurons. This happens for the initiation of a walking pattern. So, GTOs can be either excitatory or inhibitory.</p>
+<h2>Summary</h2>
+<p>In this post, I introduce various types of reflexes that cause coordinated movements. An important realization is that motor coordination (moving multiple body segments in a specific way in space and timing) is not entirely planned and determined by the brain. We have these default coordinated movement patterns. For example, withdrawing your hands from a hot pan involves the upper arm (shoulder) extending while the forearm (elbow) flexes, so the entire arm moves away from the source of the pain. This is coordinated movement where different body segments move in a specific order (temporal coordination) and space (spatial coordination). In a similar manner, when you step on a sharp object, the sensory neurons cause an even more coordinated movement to stabilize your body by activating muscles of the standing leg.</p>
+<p>Again, these coordinated movement patterns:</p>
+<ul><li>
+occur at the spinal cord
+</li><li>
+are not practiced (we have motor coordination designs of arms and legs by default)
+</li></ul>
+<p>It is noted that reflexes are stereotypical and less complicated than motor skills (deliberate, goal-oriented movements). However, the main point of this post is that thinking of coordination as planned, purposeful, and intentional movement is the wrong way to think. We do have neural circuits, by design, to invoke coordinated movement patterns. From this perspective, it is more natural to think that motor skills (planned actions we practice) utilize this default design rather than creating a new neural circuit from scratch.</p>
+<p>At the same time, spinal reflexes are never independent. Although it used to be thought of as a hard-wired structure you cannot change, the brain can modulate it, and it can adapt. That said, I will post Level 2 of reflex-related motor control in the future.</p>
 
 <h2>Key terms</h2>
 <ul class="terms"><li>Monosynaptic Stretch Reflex</li><li>Polysynaptic Circuit</li><li>Muscle Spindles</li><li>Brainstem &amp; Cerebellar Modulation</li></ul>
