@@ -22,7 +22,7 @@ const MENU = [
   document.addEventListener('DOMContentLoaded', () => {
     const $ = id => document.getElementById(id);
     document.body.insertAdjacentHTML('beforeend',
-      `<footer class="foot"><div class="wrap"><div><strong>Masahiro Yamada, Ph.D., NSCA-CSCS</strong>Assistant Professor of Kinesiology, Whittier College<br>For research, speaking or mentorship, find me on LinkedIn: Masahiro Yamada, Ph.D.</div>
+      `<footer class="foot"><div class="wrap"><div><strong>Masahiro Yamada, Ph.D., NSCA-CSCS</strong>Assistant Professor of Kinesiology, California State University San Marcos<br>For research, speaking or mentorship, find me on LinkedIn: Masahiro Yamada, Ph.D.</div>
        <nav aria-label="Footer">${links}</nav></div></footer>`);
     if (!window.POSTS) return;
     const label = p => [SERIES[p.series], p.vol && 'Vol. ' + p.vol, p.level, p.date].filter(Boolean).map(esc).join(' · ');
@@ -60,7 +60,7 @@ const MENU = [
         `<li><a href="${p.file}"${p === me ? ' aria-current="page"' : ''}>${p.vol ? esc(p.vol) + '. ' : ''}${esc(p.title)}</a></li>`).join('') + `</ol><p style="margin-top:14px"><a href="${root}blog.html" style="border:0;text-decoration:underline">All study topics</a></p>`;
       const pn = (p, t) => p ? `<a href="${p.file}"><small>${t}</small>${esc(p.title)}</a>` : '';
       $('after').innerHTML = `<nav class="pn" aria-label="Previous and next">${pn(set[i - 1], 'Previous')}${pn(set[i + 1], 'Next')}</nav>
-        <aside class="author"><p><strong>Written by Dr. Masa.</strong> Masahiro Yamada is an assistant professor of kinesiology at Whittier College who studies motor learning and control. See his <a href="${root}research.html">research</a>, <a href="${root}teaching.html">teaching</a> or <a href="${root}about.html">bio</a>.</p></aside>`;
+        <aside class="author"><p><strong>Written by Dr. Masa.</strong> Masahiro Yamada is an assistant professor of kinesiology at California State University San Marcos who studies motor learning and control. See his <a href="${root}research.html">research</a>, <a href="${root}teaching.html">teaching</a> or <a href="${root}about.html">bio</a>.</p></aside>`;
     }
   });
 }
