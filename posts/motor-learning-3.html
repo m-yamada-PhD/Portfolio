@@ -25,12 +25,13 @@
 <script src="../assets/posts.js"></script>
 <script src="../assets/site.js" data-root="../"></script>
 <main id="main">
-<div class="wrap postgrid">
-<article class="post">
+<header class="ptop"><div class="wrap"><div>
 <p class="meta" id="meta"></p>
 <h1>Information Theory</h1>
 <p class="lede">Applies Claude Shannon's 1948 mathematical quantification of information, uncertainty, and noisy communication channels to human movement.</p>
-
+</div><div class="ptop-art" id="art"></div></div></header>
+<div class="wrap postgrid">
+<article class="post">
 <!-- The post itself: h2 for headings, p for paragraphs -->
 <h2>Uncertainty &amp; Bits</h2>
 <p>Shannon defined information as uncertainty reduced by binary yes/no halving. Finding 1 key among 1,024 boxes takes log2(1024) = 10 binary questions (10 bits). Greater bits mean greater complexity and longer processing time.</p>
@@ -47,6 +48,7 @@
 <aside class="toc" id="toc"></aside>
 </div>
 </main>
+<script src="../assets/art.js"></script>
 <script src="../assets/labs.js"></script>
 </body>
 </html>

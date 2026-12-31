@@ -18,6 +18,8 @@ assets/style.css   colours and fonts
 assets/site.js     menu and footer for every page
 assets/posts.js    list of study posts
 assets/labs.js     the three interactive models
+assets/art.js      the drawings on cards and page tops (a new post without one gets its series drawing)
+assets/shot.js     the free throw on the home page
 
 HELP PEOPLE FIND A NEW PAGE
 After adding a post or changing a page title, run:
