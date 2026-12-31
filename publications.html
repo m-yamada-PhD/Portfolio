@@ -12,9 +12,11 @@
 <script src="assets/posts.js"></script>
 <script src="assets/site.js" data-root=""></script>
 <main id="main">
-<div class="wrap sec">
+<header class="ptop"><div class="wrap"><div>
 <h1>Publications</h1>
 <p class="lede">23 published papers from 2018 to 2026, 2 manuscripts under review and 8 studies in preparation.</p>
+</div><div class="ptop-art" data-art="publications"></div></div></header>
+<div class="wrap sec">
 <div class="tools"><label>Search<input type="search" id="pq" placeholder="Title, author or journal"></label><label>Theme<select id="pt"><option value="">All themes</option><option value="attention">Attentional focus and imagery</option><option value="rehab">Stroke, rehabilitation and BFR</option><option value="concussion">Concussion, balance and variability</option><option value="difficulty">Task difficulty and learning</option></select></label></div>
 <p id="pc" class="soft small" aria-live="polite"></p>
 <section class="year"><h2>2026</h2><ol>
@@ -74,10 +76,13 @@
 </ol></section>
 </div>
 </main>
+<script src="assets/art.js"></script>
 <script>
 {
   const q = document.getElementById('pq'), t = document.getElementById('pt'), c = document.getElementById('pc');
   const items = [...document.querySelectorAll('.year li')];
+  // Bold Dr. Yamada's name in each author line
+  items.forEach(li => { const a = li.querySelector('span'); a.innerHTML = a.innerHTML.replace('Yamada, M.', '<b>Yamada, M.</b>'); });
   const draw = () => {
     const w = q.value.trim().toLowerCase(); let n = 0;
     items.forEach(li => { li.hidden = !((!t.value || li.dataset.theme === t.value) && li.textContent.toLowerCase().includes(w)); if (!li.hidden) n++; });

@@ -13,27 +13,20 @@
 <script src="assets/site.js" data-root=""></script>
 <main id="main">
 <section class="hero"><div class="wrap">
-<div>
+<div class="hero-text">
 <h1>Study notes on how we learn and control movement</h1>
 <p>I’m Dr. Masa, an assistant professor of kinesiology at Whittier College, specializing in motor learning and control. Read the notes I write for students, or look through my research and teaching.</p>
 <div class="btns"><a class="btn" href="blog.html">Browse study topics</a><a class="btn line" href="about.html">About me</a></div>
 </div>
-<figure>
-<svg viewBox="0 0 600 350" role="img" aria-label="Diagram of an action potential: rest at −70 mV, threshold at −55 mV, a peak near +35 mV, then hyperpolarization and recovery" font-family="Inter,sans-serif" font-size="16" fill="#fff">
-<path d="M0 232H600" stroke="#d9bd8b" stroke-width="2" stroke-dasharray="7 7"/>
-<path d="M0 262H130C160 262 172 250 186 232C214 190 222 40 250 40C282 40 288 296 330 300C380 304 400 262 470 262H600V350H0Z" fill="#22335a"/>
-<path d="M0 262H130C160 262 172 250 186 232C214 190 222 40 250 40C282 40 288 296 330 300C380 304 400 262 470 262H600" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
-<text x="4" y="290">Rest, −70 mV</text><text x="4" y="220" fill="#d9bd8b">Threshold, −55 mV</text>
-<text x="270" y="46">Peak, about +35 mV</text><text x="190" y="140" text-anchor="end">Na⁺ flows in</text><text x="298" y="140">K⁺ flows out</text>
-<text x="345" y="330">Hyperpolarization</text>
-</svg>
-<figcaption>One action potential. <a href="posts/neurophysiology-3.html">Read how it works and fire your own</a></figcaption>
-</figure>
+<div class="hero-pic">
+<svg id="shot" viewBox="-30 0 790 530" role="img" aria-label="A basketball free throw drawn as nine overlapping stick figures, from the bend of the knees to the follow-through, with the ball’s arc to the basket and fainter arcs from other attempts"></svg>
+</div>
 </div></section>
+<div class="court"><div class="wrap"><p>One free throw in nine poses, in the style of Étienne-Jules Marey’s motion studies of the 1880s.</p><div class="play"><span id="score" aria-live="polite"></span><button id="shoot" type="button">Take a shot</button></div></div></div>
 <section class="wrap sec"><h2>Study</h2>
-<div class="doors">
-<a href="motor-learning.html"><h3>Motor Learning Review</h3><p>Nine volumes, from coordination and information theory to schema theory and dynamical systems.</p></a>
-<a href="neurophysiology.html"><h3>Neurophysiology Review</h3><p>Eleven volumes, from the neuron and action potential to muscle force and reflexes.</p></a>
+<div class="series">
+<a href="motor-learning.html"><span class="pic" data-art="ml"></span><h3>Motor Learning Review</h3><p>Nine volumes, from coordination and information theory to schema theory and dynamical systems.</p></a>
+<a class="neuro" href="neurophysiology.html"><span class="pic" data-art="neurophysiology-3"></span><h3>Neurophysiology Review</h3><p>Eleven volumes, from the neuron and action potential to muscle force and reflexes.</p></a>
 </div></section>
 <section class="sand"><div class="wrap sec"><h2>Professional portfolio</h2>
 <div class="doors">
@@ -42,6 +35,9 @@
 <a href="teaching.html"><h3>Teaching</h3><p>Motor learning and control, exercise physiology, research methods.</p></a>
 <a href="team.html"><h3>Team</h3><p>Student researchers and collaborators.</p></a>
 </div></div></section>
+<section class="words"><div class="wrap sec"><blockquote>“Life is an interesting journey with no right answers, and so is education.”</blockquote><p>From basketball coach in Japan to professor in California. <a href="about.html#story">Read my story</a></p></div></section>
 </main>
+<script src="assets/art.js"></script>
+<script src="assets/shot.js"></script>
 </body>
 </html>
